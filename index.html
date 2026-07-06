@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title data-i18n="meta.title">egekodluyor — Ege kodluyor</title>
+  <meta name="description" data-i18n-attr="content:meta.desc"
+        content="Ege — developer. Terminalde yaşar, neonla kodlar." />
+  <meta name="author" content="Ege" />
+  <meta name="theme-color" content="#060810" />
+  <link rel="canonical" href="https://egekodluyor.com/" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="egekodluyor" />
+  <meta property="og:title" content="egekodluyor — Ege kodluyor" />
+  <meta property="og:description"
+        content="Ege — developer. Terminalde yaşar, neonla kodlar. Projeler, tweetler ve iletişim tek sayfada." />
+  <meta property="og:url" content="https://egekodluyor.com/" />
+  <meta property="og:image" content="https://egekodluyor.com/assets/og.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:locale" content="tr_TR" />
+  <meta property="og:locale:alternate" content="en_US" />
+  <meta property="og:locale:alternate" content="de_DE" />
+
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:site" content="@egekodluyor" />
+  <meta name="twitter:creator" content="@egekodluyor" />
+  <meta name="twitter:title" content="egekodluyor — Ege kodluyor" />
+  <meta name="twitter:description"
+        content="Ege — developer. Terminalde yaşar, neonla kodlar." />
+  <meta name="twitter:image" content="https://egekodluyor.com/assets/og.png" />
+
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap"
+        rel="stylesheet" />
+
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body class="preloading">
+
+  <div id="preloader" aria-hidden="true">
+    <div class="preloader-inner">
+      <span class="preloader-prompt">&gt;</span>
+      <span id="preloader-line" class="preloader-line"></span>
+      <span class="preloader-caret"></span>
+    </div>
+  </div>
+
+  <canvas id="bg-canvas" aria-hidden="true"></canvas>
+  <div class="bg-grid" aria-hidden="true"></div>
+  <div class="bg-vignette" aria-hidden="true"></div>
+
+  <a href="#hero" class="skip-link">İçeriğe atla</a>
+
+  <header id="navbar" class="navbar">
+    <nav class="nav-wrap" aria-label="Ana menü">
+      <a href="#hero" class="nav-logo nav-link" aria-label="egekodluyor — ana sayfa">
+        <span class="logo-mono">ege@kodluyor</span><span class="logo-sep">:~$</span><span class="logo-caret"></span>
+      </a>
+
+      <button id="nav-toggle" class="nav-toggle" aria-expanded="false"
+              aria-controls="nav-menu"
+              data-i18n-attr="aria-label:nav.menuLabel" aria-label="Menüyü aç/kapat">
+        <span></span><span></span><span></span>
+      </button>
+
+      <div id="nav-menu" class="nav-menu">
+        <ul class="nav-links">
+          <li><a href="#about" class="nav-link" data-i18n="nav.about">Hakkımda</a></li>
+          <li><a href="#projects" class="nav-link" data-i18n="nav.projects">Projeler</a></li>
+          <li><a href="#cooking" class="nav-link" data-i18n="nav.cooking">Tweetler</a></li>
+          <li><a href="#skills" class="nav-link" data-i18n="nav.skills">Yetenekler</a></li>
+          <li><a href="#contact" class="nav-link" data-i18n="nav.contact">İletişim</a></li>
+        </ul>
+        <div class="lang-toggle" role="group"
+             data-i18n-attr="aria-label:nav.langLabel" aria-label="Dil değiştir">
+          <button class="lang-btn" data-lang="tr" aria-pressed="true">TR</button>
+          <span class="lang-div">|</span>
+          <button class="lang-btn" data-lang="en" aria-pressed="false">EN</button>
+          <span class="lang-div">|</span>
+          <button class="lang-btn" data-lang="de" aria-pressed="false">DE</button>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section id="hero" class="hero">
+      <div class="hero-grid">
+        <div class="hero-text">
+          <p class="hero-eyebrow"><span class="dot"></span>ege@kodluyor:~$ ./merhaba.sh</p>
+          <h1 class="hero-title">
+            <span id="type-target" class="type-target">Ege kodluyor</span><span class="type-caret" aria-hidden="true"></span>
+          </h1>
+          <p class="hero-tagline" data-i18n="hero.tagline">
+            Merhaba, ben Ege. Fikirleri geceleri koda, kahveyi de yakıta çeviren bir geliştiriciyim.
+          </p>
+          <div class="hero-cta">
+            <a href="#projects" class="btn btn-primary nav-link" data-magnetic data-i18n="hero.ctaProjects">Projelere bak</a>
+            <a href="#contact" class="btn btn-ghost nav-link" data-magnetic data-i18n="hero.ctaContact">İletişim</a>
+          </div>
+          <ul class="hero-social" aria-label="Sosyal bağlantılar">
+            <li>
+              <a data-social="github" href="https://github.com/egekodluyor" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+                <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor" aria-hidden="true"><path d="M12 .5A11.5 11.5 0 0 0 .5 12a11.5 11.5 0 0 0 7.86 10.92c.58.1.79-.25.79-.56v-2c-3.2.7-3.88-1.37-3.88-1.37-.53-1.34-1.29-1.7-1.29-1.7-1.05-.72.08-.71.08-.71 1.16.08 1.77 1.2 1.77 1.2 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.7 0-1.26.45-2.29 1.19-3.1-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11 11 0 0 1 5.8 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.84 1.19 3.1 0 4.43-2.7 5.4-5.26 5.69.41.36.78 1.08.78 2.18v3.23c0 .31.21.67.8.56A11.5 11.5 0 0 0 23.5 12 11.5 11.5 0 0 0 12 .5Z"/></svg>
+              </a>
+            </li>
+            <li>
+              <a data-social="x" href="https://x.com/egekodluyor" target="_blank" rel="noopener noreferrer" aria-label="X (Twitter)">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M18.24 2.25h3.31l-7.23 8.26 8.5 11.24h-6.66l-5.22-6.82-5.97 6.82H1.66l7.73-8.84L1.24 2.25H8.07l4.71 6.23 5.46-6.23Zm-1.16 17.52h1.83L7.01 4.13H5.05l12.03 15.64Z"/></svg>
+              </a>
+            </li>
+            <li>
+              <a data-mail href="mailto:ege.ozturk0202@gmail.com" aria-label="E-posta">
+                <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
+              </a>
+            </li>
+          </ul>
+        </div>
+
+        <div class="hero-photo-wrap">
+          <div class="photo-ring">
+            <div class="photo-frame">
+              <img class="photo-img" src="assets/profile.jpg"
+                   width="360" height="360" loading="eager" decoding="async"
+                   data-i18n-attr="alt:hero.photoAlt" alt="Ege profil fotoğrafı"
+                   onerror="this.classList.add('is-fallback');this.removeAttribute('src');" />
+              <span class="photo-fallback" aria-hidden="true">E</span>
+              <span class="photo-scan" aria-hidden="true"></span>
+            </div>
+          </div>
+          <div class="photo-badge"><span class="badge-dot"></span>online</div>
+          <div class="photo-note">
+            <svg class="note-arrow" viewBox="0 0 120 90" fill="none" stroke="currentColor"
+                 stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M10 84 C 34 74, 58 58, 86 26" stroke-dasharray="1 7" />
+              <path d="M74 30 L 88 23 L 83 39" />
+            </svg>
+            <span class="note-text" data-i18n="hero.photoNote">bu yaştayken bile sizin problemlerinizi eğlencesine çözüyordum</span>
+          </div>
+        </div>
+      </div>
+
+      <a href="#about" class="scroll-cue nav-link" aria-hidden="true" tabindex="-1">
+        <span class="scroll-cue-txt" data-i18n="hero.scroll">kaydır</span>
+        <span class="scroll-cue-arrow"></span>
+      </a>
+    </section>
+
+    <section id="about" class="section about">
+      <div class="section-inner">
+        <h2 class="section-title glitch" data-text="Hakkımda" data-i18n="about.title">Hakkımda</h2>
+        <p class="section-sub" data-i18n="about.whoami">Kısaca ben — kod, kahve ve merak üçgeninde bir yerlerde.</p>
+
+        <div class="about-grid">
+          <div class="terminal-card reveal">
+            <div class="terminal-bar">
+              <span class="tb-dot tb-red"></span>
+              <span class="tb-dot tb-yellow"></span>
+              <span class="tb-dot tb-green"></span>
+              <span class="terminal-title">ege — bash — 80×24</span>
+            </div>
+            <div class="terminal-body">
+              <p class="term-line"><span class="term-prompt">$</span> whoami</p>
+              <p class="term-out" data-i18n="about.bio1">Ben Ege. Bir şeyleri parçalarına ayırıp yeniden, ama bu sefer daha güzel biçimde kurmayı seven bir geliştiriciyim.</p>
+              <p class="term-out" data-i18n="about.bio2">Temiz kod, hızlı arayüz ve "bunu otomatikleştirebilirim" cümlesi zayıf noktam.</p>
+              <p class="term-out" data-i18n="about.bio3">Sürekli öğreniyorum; çünkü stack her hafta değişiyor ve ben de değişmeyi seviyorum.</p>
+              <p class="term-line"><span class="term-prompt">$</span> <span class="term-cursor">█</span></p>
+            </div>
+          </div>
+
+          <ul class="stats reveal">
+            <li class="stat">
+              <span class="stat-num" data-count="0" data-text="∞" data-suffix="">∞</span>
+              <span class="stat-label" data-i18n="about.statCoffee">kahve</span>
+            </li>
+            <li class="stat">
+              <span class="stat-num" data-count="12" data-suffix="+">12+</span>
+              <span class="stat-label" data-i18n="about.statProjects">yan proje</span>
+            </li>
+            <li class="stat">
+              <span class="stat-num" data-count="0" data-text="24/7" data-suffix="">24/7</span>
+              <span class="stat-label" data-i18n="about.statCurious">merak</span>
+            </li>
+            <li class="stat">
+              <span class="stat-num" data-count="99" data-suffix="%">99%</span>
+              <span class="stat-label" data-i18n="about.statCommits">commit ruhu</span>
+            </li>
+          </ul>
+        </div>
+
+        <h3 class="edu-title reveal" data-i18n="about.eduTitle">Eğitim</h3>
+        <div class="edu-grid">
+          <div class="edu-card reveal" data-tilt>
+            <div class="edu-logo-wrap">
+              <img class="edu-logo" src="https://upload.wikimedia.org/wikipedia/tr/4/49/IEL_Logo.png"
+                   alt="İstanbul Erkek Lisesi arması" width="48" height="59" loading="lazy"
+                   onerror="this.classList.add('is-hidden');this.nextElementSibling.classList.add('is-visible');" />
+              <span class="edu-logo-fallback" aria-hidden="true">İEL</span>
+            </div>
+            <div class="edu-info">
+              <span class="edu-name" data-i18n="about.edu1Name">İstanbul Erkek Lisesi</span>
+              <span class="edu-desc" data-i18n="about.edu1Desc">Mezun — sarı-siyah ekol</span>
+            </div>
+          </div>
+          <div class="edu-card reveal" data-tilt>
+            <div class="edu-logo-wrap">
+              <img class="edu-logo" src="https://upload.wikimedia.org/wikipedia/commons/0/06/LMU_Muenchen_Logo.svg"
+                   alt="Ludwig-Maximilians-Universität München logosu" width="76" height="40" loading="lazy"
+                   onerror="this.classList.add('is-hidden');this.nextElementSibling.classList.add('is-visible');" />
+              <span class="edu-logo-fallback" aria-hidden="true">LMU</span>
+            </div>
+            <div class="edu-info">
+              <span class="edu-name" data-i18n="about.edu2Name">Ludwig-Maximilians-Universität München</span>
+              <span class="edu-desc" data-i18n="about.edu2Desc">Ana dal: Informatik (Bilgisayar Bilimi) · Yan dal: Volkswirtschaftslehre (Ekonomi)</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects" class="section projects">
+      <div class="section-inner">
+        <h2 class="section-title glitch" data-text="Projeler" data-i18n="projects.title">Projeler</h2>
+        <p class="section-sub" data-i18n="projects.subtitle">Boş vakitte pişen, bazen de kaçınılmaz olarak yeniden yazılan işler.</p>
+        <div id="projects-grid" class="projects-grid"></div>
+      </div>
+    </section>
+
+    <section id="cooking" class="section cooking">
+      <div class="section-inner">
+        <h2 class="section-title glitch" data-text="Tweetler" data-i18n="cooking.title">Tweetler</h2>
+        <p class="section-sub" data-i18n="cooking.subtitle">X'te paylaştıklarımdan seçmeler — AI ile kod yazarken ne tuttu, ne tutmadı.</p>
+        <div id="cooking-grid" class="cooking-grid"></div>
+        <div class="cooking-more">
+          <a data-social="x" href="https://x.com/egekodluyor" target="_blank" rel="noopener noreferrer" class="btn btn-ghost" data-magnetic>
+            <span data-i18n="cooking.more">Daha fazlası X'te</span> →
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills" class="section skills">
+      <div class="section-inner">
+        <h2 class="section-title glitch" data-text="Yetenekler" data-i18n="skills.title">Yetenekler</h2>
+        <p class="section-sub" data-i18n="skills.subtitle">Ellerimi kirlettiğim araçlar. Liste büyümeye devam ediyor.</p>
+
+        <div class="skills-wrap">
+          <div class="skill-group reveal">
+            <h3 class="skill-cat" data-i18n="skills.langs">Diller</h3>
+            <ul id="skills-langs" class="skill-chips"></ul>
+          </div>
+          <div class="skill-group reveal">
+            <h3 class="skill-cat" data-i18n="skills.frontend">Frontend</h3>
+            <ul id="skills-frontend" class="skill-chips"></ul>
+          </div>
+          <div class="skill-group reveal">
+            <h3 class="skill-cat" data-i18n="skills.backend">Backend</h3>
+            <ul id="skills-backend" class="skill-chips"></ul>
+          </div>
+          <div class="skill-group reveal">
+            <h3 class="skill-cat" data-i18n="skills.tools">Araçlar</h3>
+            <ul id="skills-tools" class="skill-chips"></ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section contact">
+      <div class="section-inner contact-inner">
+        <h2 class="section-title glitch" data-text="İletişim" data-i18n="contact.title">İletişim</h2>
+        <p class="section-sub" data-i18n="contact.subtitle">Bir fikir, bir soru ya da sadece "selam" — kutuyu açık tutuyorum.</p>
+
+        <div class="contact-actions">
+          <a data-mail href="mailto:ege.ozturk0202@gmail.com" class="btn btn-primary btn-lg" data-magnetic>
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
+            <span data-i18n="contact.cta">Bana yaz</span>
+          </a>
+          <button id="copy-email" class="copy-btn"
+                  data-i18n-attr="aria-label:contact.copy" aria-label="E-postayı kopyala">
+            <span class="copy-email-text">ege.ozturk0202@gmail.com</span>
+            <span class="copy-icons">
+              <svg class="ic-copy" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg>
+              <svg class="ic-check" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m20 6-11 11-5-5"/></svg>
+            </span>
+            <span class="copy-tooltip" data-i18n="contact.copied">Kopyalandı!</span>
+          </button>
+        </div>
+
+        <p class="contact-or" data-i18n="contact.orFind">ya da beni burada bul:</p>
+        <ul class="contact-social" aria-label="Sosyal bağlantılar">
+          <li>
+            <a data-social="github" href="https://github.com/egekodluyor" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+              <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor" aria-hidden="true"><path d="M12 .5A11.5 11.5 0 0 0 .5 12a11.5 11.5 0 0 0 7.86 10.92c.58.1.79-.25.79-.56v-2c-3.2.7-3.88-1.37-3.88-1.37-.53-1.34-1.29-1.7-1.29-1.7-1.05-.72.08-.71.08-.71 1.16.08 1.77 1.2 1.77 1.2 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.7 0-1.26.45-2.29 1.19-3.1-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11 11 0 0 1 5.8 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.84 1.19 3.1 0 4.43-2.7 5.4-5.26 5.69.41.36.78 1.08.78 2.18v3.23c0 .31.21.67.8.56A11.5 11.5 0 0 0 23.5 12 11.5 11.5 0 0 0 12 .5Z"/></svg>
+            </a>
+          </li>
+          <li>
+            <a data-social="x" href="https://x.com/egekodluyor" target="_blank" rel="noopener noreferrer" aria-label="X (Twitter)">
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M18.24 2.25h3.31l-7.23 8.26 8.5 11.24h-6.66l-5.22-6.82-5.97 6.82H1.66l7.73-8.84L1.24 2.25H8.07l4.71 6.23 5.46-6.23Zm-1.16 17.52h1.83L7.01 4.13H5.05l12.03 15.64Z"/></svg>
+            </a>
+          </li>
+          <li>
+            <a data-mail href="mailto:ege.ozturk0202@gmail.com" aria-label="E-posta">
+              <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
+            </a>
+          </li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-inner">
+      <a href="#hero" class="footer-logo nav-link" aria-label="egekodluyor — yukarı dön">
+        <span class="logo-mono">ege@kodluyor</span><span class="logo-sep">:~$</span>
+      </a>
+      <p class="footer-tag">
+        © <span id="year">2026</span> egekodluyor.com — <span data-i18n="footer.tagline" data-i18n-html>&lt;3 ve bolca kahveyle derlendi</span>
+      </p>
+      <a href="#hero" class="footer-top nav-link" data-i18n="footer.backTop">Yukarı dön</a>
+    </div>
+  </footer>
+
+  <script src="js/main.js" defer></script>
+</body>
+</html>
